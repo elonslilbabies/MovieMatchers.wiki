@@ -16,5 +16,6 @@ On a small scale project, pushing and committing freely is not uncommon, but as 
 * Ask yourself these questions:
   * Why am I creating a new branch?
   * What feature will be created on this branch that will later be implemented in the master?
-* Based off of your answers to those questions, run `git checkout -b <your name/your branch name>`
+* Based off of your answers to those questions, run `git checkout -b <your intials/your branch name>` (ex. NH/CSS-Refactor)
+* Push the Branch to the Remote with `git push -u origin <your intials/your branch name>` (ex. git push -u origin NH/CSS-Refactor)
 
